@@ -15,7 +15,7 @@
 #### mail link
 [abcd@gmail.com](mailto:abcd@gmai.com)
 
-#### table of content(it's not works)
+#### table of content
 1. [my topic title](#my-topic-title)
 2. [my topic subtitle](#my-topic-subtitle)
 
