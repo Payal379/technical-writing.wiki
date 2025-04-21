@@ -21,8 +21,8 @@
 
 #### Create the link to you tube
 <div align="left">
-<a href="https://youtu.be/LtH0zuccZJ4">
-<img src="https://youtu.be/LtH0zuccZJ4/o.jpg" style="width: 100%;">
+<a href="https://www.youtube.com/watch?v=LtH0zuccZJ4">
+<img src="https://img.youtube.com/vi/LtH0zuccZJ4/0.jpg" style="width: 100%;">
 </a>
 </div>
 
